@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+
+    <link rel="icon" href="IMG/item8.webp" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>八闽遗韵 · 福建非遗数字博物馆</title>
+    <link rel="stylesheet" href="CSS/style.css" />
+    <script defer src="JS/data.js"></script>
+    <script defer src="JS/map.js"></script>
+    <script defer src="JS/regions.js"></script>
+    <script defer src="JS/questions.js"></script>
+    <script defer src="JS/main.js"></script>
+    <script defer src="JS/pages.js"></script>
+    <script defer src="JS/courtyard.js"></script>
+    <link rel="preload" as="image" href="IMG/tulou.png" />
+    <link rel="stylesheet" href="CSS/courtyard.css" />
+  </head>
+  <body data-page="crafts">
+    <header>
+      <button class="brand" aria-label="八闽遗韵首页" onclick="home()">
+        <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="32" cy="32" r="30" />
+          <path d="M6 30Q32 10 58 30L55 35Q32 21 9 35Z" fill="currentColor" />
+          <path
+            d="M10 34V49M54 34V49M15 32V54M49 32V54M20 30V57M44 30V57M25 60V45a7 7 0 0 1 14 0V60M29 60V46a3 3 0 0 1 6 0V60M10 41Q32 28 54 41M10 48L25 43M39 43L54 48M21 20Q32 7 43 20Z"
+          />
+        </svg>
+        <span>八闽遗韵<small>福建非遗数字博物馆</small></span>
+      </button>
+
+      <div class="tools">
+        <button aria-label="搜索非遗" onclick="navigate('heritage.html?search=1')">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10" cy="10" r="7.5" />
+            <path d="m16 16 6 6" />
+          </svg>
+        </button>
+        <button id="music" title="开启背景音乐" aria-label="背景音乐" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M4 10v4m4-8v12m4-16v20m4-15v10m4-8v6" /></svg>
+        </button>
+        <a class="book" href="user.html" aria-label="我的印记" title="我的印记">印</a>
+      </div>
+    </header>
+    <main class="sub">
+      <section class="sheet">
+        <h2>匠心传承</h2>
+        <div id="page">
+          <div class="split">
+            <button class="zoom" aria-label="放大插画"></button>
+            <div>
+              <section id="exhibitInfo" aria-live="polite">
+                <span class="meta"></span>
+                <h2></h2>
+                <a id="artisan" class="archive" target="_blank" rel="noopener"></a>
+                <ol></ol>
+                <p></p>
+              </section>
+              <div class="steps">
+                <button class="round" id="prev" aria-label="上一项">←</button>
+                <button class="primary" id="enterHall">进入展厅</button>
+                <button class="round" id="next" aria-label="下一项">→</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <dialog aria-labelledby="modalTitle">
+      <button class="round close" aria-label="关闭" onclick="this.parentNode.close()">×</button>
+      <section id="content"></section>
+    </dialog>
+  </body>
+</html>

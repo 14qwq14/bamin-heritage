@@ -1,0 +1,6 @@
+data.json
+data.json.tmp
+*.zip
+node_modules/
+.DS_Store
+Thumbs.db
